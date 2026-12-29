@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+appendixA/*.npy
+appendixA/*.png
+.DS_Store

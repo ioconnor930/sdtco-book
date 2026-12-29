@@ -1,0 +1,14 @@
+{
+  "title": "Co-Optimizing the Silicon Stack: code and notebooks",
+  "description": "Companion code of the graduate textbook Co-Optimizing the Silicon Stack: Design Methods for Emerging Devices, Photonics and AI Hardware (Springer). The reference model of the running example of Appendix A with the scripts behind its numbers and figures, and one notebook per AI in the loop box of Chapters 4 to 14.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "O'Connor, Ian",
+      "affiliation": "Ecole Centrale de Lyon, Lyon Institute of Nanotechnology (INL, CNRS UMR 5270)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["design-technology co-optimization", "system-technology co-optimization", "emerging devices", "silicon photonics", "AI hardware", "design space exploration"],
+  "access_right": "open"
+}

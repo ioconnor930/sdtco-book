@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these notebooks, please cite them as below, and cite the book."
+title: "Co-Optimizing the Silicon Stack: code and notebooks"
+type: software
+authors:
+  - family-names: "O'Connor"
+    given-names: "Ian"
+    affiliation: "Ecole Centrale de Lyon, Lyon Institute of Nanotechnology (INL, CNRS UMR 5270)"
+repository-code: "https://github.com/ioconnor930/sdtco-book"
+license: MIT
+version: "1.0.0"
+keywords:
+  - design-technology co-optimization
+  - system-technology co-optimization
+  - emerging devices
+  - silicon photonics
+  - AI hardware
+  - design space exploration
+preferred-citation:
+  type: book
+  title: "Co-Optimizing the Silicon Stack: Design Methods for Emerging Devices, Photonics and AI Hardware"
+  authors:
+    - family-names: "O'Connor"
+      given-names: "Ian"
+  publisher:
+    name: "Springer"

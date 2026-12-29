@@ -1,0 +1,23 @@
+name: check
+on: [push, pull_request]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Notebooks
+        run: python tools/run_notebooks.py
+      - name: Appendix A scripts
+        working-directory: appendixA
+        run: |
+          python tile.py
+          python a4_sens.py
+          python a5_opt.py
+          python a6_mo.py
+          python a7_sur.py
+          python a8_rob.py
+          python figs.py

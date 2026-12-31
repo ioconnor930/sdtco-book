@@ -4,3 +4,5 @@ __pycache__/
 appendixA/*.npy
 appendixA/*.png
 .DS_Store
+appendixC/search_log.csv
+appendixC/*.pdf

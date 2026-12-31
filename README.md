@@ -1,14 +1,17 @@
 # Co-Optimizing the Silicon Stack: code and notebooks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25770031.svg)](https://doi.org/10.5281/zenodo.25770031)
+
 Companion repository of the graduate textbook
 
 > Ian O'Connor, *Co-Optimizing the Silicon Stack: Design Methods for Emerging Devices, Photonics and AI Hardware*, Springer (forthcoming).
 
-It holds two things:
+It holds three things:
 
 | Folder | What it is | Book |
 |---|---|---|
 | `appendixA/` | The reference model of the running example (an edge-AI accelerator tile on the vertical nanowire library of Chapter 6) and the scripts behind every number and figure of Appendix A | Appendix A |
+| `appendixC/` | The scripts behind the numbers of Appendix C (optimization in engineering design) and of the design review after Chapter 14, and the script that draws Figures C.1 and R.1 | Appendix C, design review |
 | `notebooks/` | One notebook per *AI in the loop* box: the prompt, a check against the chapter's worked example, and the failure case of the box reproduced with numbers | Chapters 4 to 14 |
 
 ## Run it
@@ -44,9 +47,13 @@ python a6_mo.py                        # Section A.6: Pareto front
 python a7_sur.py                       # Section A.7: surrogates and Bayesian optimization
 python a8_rob.py                       # Section A.8: robust design
 python figs.py                         # the figures of Appendix A (run a4_sens.py first)
+cd ../appendixC
+python design_review.py                # Appendix C examples and the design review: mapping, costs, checks
+python laboratory.py                   # the laboratory of Section C.9 (writes search_log.csv)
+python figures_v13.py                  # Figures C.1 and R.1 (needs Matplotlib and Liberation Sans)
 ```
 
-`figs.py` reads the Monte Carlo samples that `a4_sens.py` saves, so run it after that script. The notebooks need only NumPy and SciPy; the Appendix A scripts also use SALib, pymoo, cma, scikit-learn and Matplotlib.
+`figs.py` reads the Monte Carlo samples that `a4_sens.py` saves, so run it after that script. The notebooks need only NumPy and SciPy; the Appendix A scripts also use SALib, pymoo, cma, scikit-learn and Matplotlib. `design_review.py` and `laboratory.py` need only the Python standard library and the model `appendixA/tile.py`; they use invented teaching data for the design review, not results of the research projects.
 
 ## What the notebooks are, and are not
 
@@ -58,7 +65,7 @@ If you find an error in the code, a notebook or the book, please open an issue. 
 
 ## How to cite
 
-Use the *Cite this repository* button on GitHub, or the DOI of the archived release given on the Zenodo badge once it exists. Please cite the book as well.
+Use the *Cite this repository* button on GitHub, or the archive DOI [10.5281/zenodo.25770031](https://doi.org/10.5281/zenodo.25770031), which always resolves to the latest release. Please cite the book as well.
 
 ## Licence
 

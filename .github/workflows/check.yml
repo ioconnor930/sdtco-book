@@ -21,3 +21,8 @@ jobs:
           python a7_sur.py
           python a8_rob.py
           python figs.py
+      - name: Appendix C and design review scripts
+        working-directory: appendixC
+        run: |
+          python design_review.py
+          python laboratory.py
